@@ -1,0 +1,7 @@
+Bloco,Dias,Período,Duração (h),Tipo,Foco,Sprint ou componente,Origem
+Aula noturna,Segunda a quinta,Noite,,Aula,"Conteúdo do curso que alimenta o projeto (Java, Spring, React, banco de dados)",Todas,Dado do projeto
+Registro rápido no KB,Segunda a quinta,Depois da aula,0.5,Documentação,"Anotar decisões, erros resolvidos e aprendizados na Base de Conhecimento",Documentação,Sugestão para ajustar
+Prática do back-end,Sexta,Manhã,3,Prática,"API REST, regras de negócio, PostgreSQL e segurança (JWT)",Backend,Sugestão para ajustar
+Prática do front-end,Sábado,Manhã,3,Prática,"Telas em React com Fluent UI, mapa e relatórios",Frontend,Sugestão para ajustar
+Integrações e automações,Sábado,Tarde,2,Prática,"Google Maps, Geocoding API, n8n e Gemini",Integrações,Sugestão para ajustar
+Revisão semanal,Domingo,Tarde,1,Revisão,"Atualizar Status no Plano de Ação, registrar o Acompanhamento e escolher as 3 prioridades da semana",Todas,Sugestão para ajustar

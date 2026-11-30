@@ -1,0 +1,168 @@
+titulo,corpo,rotulos,marco,estado
+[S01] Levantar requisitos e público-alvo,"**Épico:** Produto e arquitetura
+**Sprint:** S01 - Descoberta e fundação
+**Componente:** Produto
+**Período:** 01/10 a 04/10
+**Estimativa:** 3 a 5 dias
+
+**Subtarefas**
+- [x] Mapear funcionalidades e fluxos
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: Produto,S01 - Descoberta e fundação,fechada
+[S01] Definir arquitetura e modelo de dados,"**Épico:** Produto e arquitetura
+**Sprint:** S01 - Descoberta e fundação
+**Componente:** Arquitetura
+**Período:** 01/10 a 04/10
+**Estimativa:** 3 a 5 dias
+
+**Subtarefas**
+- [x] Preparar ambiente e repositório
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: Arquitetura,S01 - Descoberta e fundação,fechada
+[S02] Implementar esquema e persistência,"**Épico:** API e persistência de dados
+**Sprint:** S02 - API e dados
+**Componente:** Backend
+**Período:** 06/10 a 09/10
+**Estimativa:** 3 a 4 dias
+
+**Subtarefas**
+- [x] Configurar PostgreSQL e scripts
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: Backend,S02 - API e dados,fechada
+[S02] Disponibilizar endpoints de cadastros,"**Épico:** API e persistência de dados
+**Sprint:** S02 - API e dados
+**Componente:** Backend
+**Período:** 06/10 a 10/10
+**Estimativa:** 4 a 5 dias
+
+**Subtarefas**
+- [x] Validar regras e relacionamentos
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: Backend,S02 - API e dados,fechada
+[S02] Implementar avaliações e indicadores de escola,"**Épico:** API e persistência de dados
+**Sprint:** S02 - API e dados
+**Componente:** Backend
+**Período:** 06/10 a 09/10
+**Estimativa:** 3 a 5 dias
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: Backend,S02 - API e dados,fechada
+[S03] Criar estrutura de navegação e identidade visual,"**Épico:** Interface e gestão educacional
+**Sprint:** S03 - Interface e cadastros
+**Componente:** Frontend
+**Período:** 12/10 a 15/10
+**Estimativa:** 3 a 4 dias
+
+**Subtarefas**
+- [x] Implementar componentes reutilizáveis
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: Frontend,S03 - Interface e cadastros,fechada
+[S03] Construir telas de cadastros educacionais,"**Épico:** Interface e gestão educacional
+**Sprint:** S03 - Interface e cadastros
+**Componente:** Frontend
+**Período:** 12/10 a 16/10
+**Estimativa:** 4 a 5 dias
+
+**Subtarefas**
+- [x] Implementar consulta e manutenção de registros
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: Frontend,S03 - Interface e cadastros,fechada
+[S03] Importar cadastros a partir de planilhas,"**Épico:** Interface e gestão educacional
+**Sprint:** S03 - Interface e cadastros
+**Componente:** Integrações
+**Período:** 12/10 a 16/10
+**Estimativa:** 4 a 5 dias
+
+**Subtarefas**
+- [x] Validar colunas e dependências de importação
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: Integrações,S03 - Interface e cadastros,fechada
+[S04] Criar telas de avaliação,"**Épico:** Avaliações e acompanhamento do ODS 4
+**Sprint:** S04 - Avaliações e indicadores
+**Componente:** Frontend
+**Período:** 17/10 a 19/10
+**Estimativa:** 2 a 3 dias
+
+**Subtarefas**
+- [x] Integrar avaliações à API
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: Frontend,S04 - Avaliações e indicadores,fechada
+[S04] Construir dashboard e relatório gerencial,"**Épico:** Avaliações e acompanhamento do ODS 4
+**Sprint:** S04 - Avaliações e indicadores
+**Componente:** Dados e Analytics
+**Período:** 17/10 a 21/10
+**Estimativa:** 4 a 5 dias
+
+**Subtarefas**
+- [x] Implementar agregações e visualizações
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: Dados e Analytics,S04 - Avaliações e indicadores,fechada
+[S04] Apresentar contexto e mapa educacional,"**Épico:** Avaliações e acompanhamento do ODS 4
+**Sprint:** S04 - Avaliações e indicadores
+**Componente:** Frontend
+**Período:** 17/10 a 20/10
+**Estimativa:** 3 a 4 dias
+
+**Subtarefas**
+- [x] Integrar dados geográficos e fontes
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: Frontend,S04 - Avaliações e indicadores,fechada
+[S05] Gerenciar produtos e pedidos,"**Épico:** Suprimentos e controle de acesso
+**Sprint:** S05 - Suprimentos e segurança
+**Componente:** Frontend
+**Período:** 22/10 a 25/10
+**Estimativa:** 3 a 4 dias
+
+**Subtarefas**
+- [x] Integrar fluxo de suprimentos à API
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: Frontend,S05 - Suprimentos e segurança,fechada
+[S05] Proteger operações administrativas com autenticação,"**Épico:** Suprimentos e controle de acesso
+**Sprint:** S05 - Suprimentos e segurança
+**Componente:** Segurança
+**Período:** 22/10 a 25/10
+**Estimativa:** 3 a 5 dias
+
+**Subtarefas**
+- [x] Aplicar autorização e controle de sessão
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: Segurança,S05 - Suprimentos e segurança,fechada
+[S05] Integrar automações e auditoria,"**Épico:** Suprimentos e controle de acesso
+**Sprint:** S05 - Suprimentos e segurança
+**Componente:** Integrações
+**Período:** 22/10 a 25/10
+**Estimativa:** 3 a 4 dias
+
+**Subtarefas**
+- [ ] Validar integração e registros de eventos
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: Integrações,S05 - Suprimentos e segurança,aberta
+[S06] Executar testes de integração e aceitação,"**Épico:** Qualidade, publicação e documentação
+**Sprint:** S06 - Validação e entrega
+**Componente:** Qualidade
+**Período:** 25/10 a 28/10
+**Estimativa:** 3 a 4 dias
+
+**Subtarefas**
+- [ ] Tratar erros da API e mensagens ao usuário
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: Qualidade,S06 - Validação e entrega,aberta
+[S06] Preparar publicação dos serviços,"**Épico:** Qualidade, publicação e documentação
+**Sprint:** S06 - Validação e entrega
+**Componente:** DevOps
+**Período:** 25/10 a 27/10
+**Estimativa:** 3 a 3 dias
+
+**Subtarefas**
+- [ ] Verificar configuração e saúde após publicação
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: DevOps,S06 - Validação e entrega,fechada
+[S06] Concluir documentação e apresentação do produto,"**Épico:** Qualidade, publicação e documentação
+**Sprint:** S06 - Validação e entrega
+**Componente:** Documentação
+**Período:** 25/10 a 27/10
+**Estimativa:** 2 a 3 dias
+
+**Subtarefas**
+- [ ] Revisar conteúdo e materiais de entrega
+
+**Definição de pronto:** veja a seção 10 do PLANEJAMENTO.md.",tipo: story;componente: Documentação,S06 - Validação e entrega,aberta

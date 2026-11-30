@@ -1,0 +1,40 @@
+Item,ID,Tipo,Épico,Sprint,Componente,Início,Fim,Prazo médio (texto),Mín (dias),Máx (dias),Média (dias),Status,Esforço (dias),Objetivo
+Produto e arquitetura,1000,Epic,Produto e arquitetura,S01 - Descoberta e fundação,Produto,2026-10-01,2026-10-04,2 a 3 semanas,14,21,17.5,Concluído,0,Entregar o sistema Semear
+Levantar requisitos e público-alvo,1001,Story,Produto e arquitetura,S01 - Descoberta e fundação,Produto,2026-10-01,2026-10-04,3 a 5 dias,3,5,4,Concluído,4,Entregar o sistema Semear
+Mapear funcionalidades e fluxos,1002,Sub-task,Produto e arquitetura,S01 - Descoberta e fundação,Produto,2026-10-02,2026-10-03,1 a 2 dias,1,2,1.5,Concluído,0,Entregar o sistema Semear
+Definir arquitetura e modelo de dados,1003,Story,Produto e arquitetura,S01 - Descoberta e fundação,Arquitetura,2026-10-01,2026-10-04,3 a 5 dias,3,5,4,Concluído,4,Entregar o sistema Semear
+Preparar ambiente e repositório,1004,Sub-task,Produto e arquitetura,S01 - Descoberta e fundação,DevOps,2026-10-02,2026-10-03,1 a 2 dias,1,2,1.5,Concluído,0,Entregar o sistema Semear
+API e persistência de dados,1100,Epic,API e persistência de dados,S02 - API e dados,Backend,2026-10-06,2026-10-10,3 a 4 semanas,21,28,24.5,Concluído,0,Entregar o sistema Semear
+Implementar esquema e persistência,1101,Story,API e persistência de dados,S02 - API e dados,Backend,2026-10-06,2026-10-09,3 a 4 dias,3,4,3.5,Concluído,3.5,Entregar o sistema Semear
+Configurar PostgreSQL e scripts,1102,Sub-task,API e persistência de dados,S02 - API e dados,Dados,2026-10-07,2026-10-08,1 a 2 dias,1,2,1.5,Concluído,0,Entregar o sistema Semear
+Disponibilizar endpoints de cadastros,1103,Story,API e persistência de dados,S02 - API e dados,Backend,2026-10-06,2026-10-10,4 a 5 dias,4,5,4.5,Concluído,4.5,Entregar o sistema Semear
+Validar regras e relacionamentos,1104,Sub-task,API e persistência de dados,S02 - API e dados,Backend,2026-10-07,2026-10-08,1 a 2 dias,1,2,1.5,Concluído,0,Entregar o sistema Semear
+Implementar avaliações e indicadores de escola,1105,Story,API e persistência de dados,S02 - API e dados,Backend,2026-10-06,2026-10-09,3 a 5 dias,3,5,4,Concluído,4,Entregar o sistema Semear
+Interface e gestão educacional,1200,Epic,Interface e gestão educacional,S03 - Interface e cadastros,Frontend,2026-10-12,2026-10-16,3 a 4 semanas,21,28,24.5,Concluído,0,Entregar o sistema Semear
+Criar estrutura de navegação e identidade visual,1201,Story,Interface e gestão educacional,S03 - Interface e cadastros,Frontend,2026-10-12,2026-10-15,3 a 4 dias,3,4,3.5,Concluído,3.5,Entregar o sistema Semear
+Implementar componentes reutilizáveis,1202,Sub-task,Interface e gestão educacional,S03 - Interface e cadastros,Frontend,2026-10-13,2026-10-15,2 a 3 dias,2,3,2.5,Concluído,0,Entregar o sistema Semear
+Construir telas de cadastros educacionais,1203,Story,Interface e gestão educacional,S03 - Interface e cadastros,Frontend,2026-10-12,2026-10-16,4 a 5 dias,4,5,4.5,Concluído,4.5,Entregar o sistema Semear
+Implementar consulta e manutenção de registros,1204,Sub-task,Interface e gestão educacional,S03 - Interface e cadastros,Frontend,2026-10-13,2026-10-15,2 a 3 dias,2,3,2.5,Concluído,0,Entregar o sistema Semear
+Importar cadastros a partir de planilhas,1205,Story,Interface e gestão educacional,S03 - Interface e cadastros,Integrações,2026-10-12,2026-10-16,4 a 5 dias,4,5,4.5,Concluído,4.5,Entregar o sistema Semear
+Validar colunas e dependências de importação,1206,Sub-task,Interface e gestão educacional,S03 - Interface e cadastros,Integrações,2026-10-13,2026-10-14,1 a 2 dias,1,2,1.5,Concluído,0,Entregar o sistema Semear
+Avaliações e acompanhamento do ODS 4,1300,Epic,Avaliações e acompanhamento do ODS 4,S04 - Avaliações e indicadores,Dados e Analytics,2026-10-17,2026-10-21,2 a 3 semanas,14,21,17.5,Concluído,0,Apoiar o ODS 4 com indicadores
+Criar telas de avaliação,1301,Story,Avaliações e acompanhamento do ODS 4,S04 - Avaliações e indicadores,Frontend,2026-10-17,2026-10-19,2 a 3 dias,2,3,2.5,Concluído,2.5,Apoiar o ODS 4 com indicadores
+Integrar avaliações à API,1302,Sub-task,Avaliações e acompanhamento do ODS 4,S04 - Avaliações e indicadores,Backend,2026-10-18,2026-10-19,1 a 2 dias,1,2,1.5,Concluído,0,Apoiar o ODS 4 com indicadores
+Construir dashboard e relatório gerencial,1303,Story,Avaliações e acompanhamento do ODS 4,S04 - Avaliações e indicadores,Dados e Analytics,2026-10-17,2026-10-21,4 a 5 dias,4,5,4.5,Concluído,4.5,Apoiar o ODS 4 com indicadores
+Implementar agregações e visualizações,1304,Sub-task,Avaliações e acompanhamento do ODS 4,S04 - Avaliações e indicadores,Dados e Analytics,2026-10-18,2026-10-20,2 a 3 dias,2,3,2.5,Concluído,0,Apoiar o ODS 4 com indicadores
+Apresentar contexto e mapa educacional,1305,Story,Avaliações e acompanhamento do ODS 4,S04 - Avaliações e indicadores,Frontend,2026-10-17,2026-10-20,3 a 4 dias,3,4,3.5,Concluído,3.5,Apoiar o ODS 4 com indicadores
+Integrar dados geográficos e fontes,1306,Sub-task,Avaliações e acompanhamento do ODS 4,S04 - Avaliações e indicadores,Integrações,2026-10-18,2026-10-19,2 dias,2,2,2,Concluído,0,Apoiar o ODS 4 com indicadores
+Suprimentos e controle de acesso,1400,Epic,Suprimentos e controle de acesso,S05 - Suprimentos e segurança,Segurança,2026-10-22,2026-10-25,2 a 3 semanas,14,21,17.5,Em andamento,0,Entregar o sistema Semear
+Gerenciar produtos e pedidos,1401,Story,Suprimentos e controle de acesso,S05 - Suprimentos e segurança,Frontend,2026-10-22,2026-10-25,3 a 4 dias,3,4,3.5,Concluído,3.5,Entregar o sistema Semear
+Integrar fluxo de suprimentos à API,1402,Sub-task,Suprimentos e controle de acesso,S05 - Suprimentos e segurança,Backend,2026-10-23,2026-10-24,2 dias,2,2,2,Concluído,0,Entregar o sistema Semear
+Proteger operações administrativas com autenticação,1403,Story,Suprimentos e controle de acesso,S05 - Suprimentos e segurança,Segurança,2026-10-22,2026-10-25,3 a 5 dias,3,5,4,Concluído,4,Entregar o sistema Semear
+Aplicar autorização e controle de sessão,1404,Sub-task,Suprimentos e controle de acesso,S05 - Suprimentos e segurança,Segurança,2026-10-23,2026-10-24,2 dias,2,2,2,Concluído,0,Entregar o sistema Semear
+Integrar automações e auditoria,1405,Story,Suprimentos e controle de acesso,S05 - Suprimentos e segurança,Integrações,2026-10-22,2026-10-25,3 a 4 dias,3,4,3.5,Em andamento,3.5,Entregar o sistema Semear
+Validar integração e registros de eventos,1406,Sub-task,Suprimentos e controle de acesso,S05 - Suprimentos e segurança,Qualidade,2026-10-23,2026-10-24,1 a 2 dias,1,2,1.5,Em andamento,0,Entregar o sistema Semear
+"Qualidade, publicação e documentação",1500,Epic,"Qualidade, publicação e documentação",S06 - Validação e entrega,DevOps e Qualidade,2026-10-25,2026-10-28,2 semanas,14,14,14,Em andamento,0,Documentar e entregar o projeto
+Executar testes de integração e aceitação,1501,Story,"Qualidade, publicação e documentação",S06 - Validação e entrega,Qualidade,2026-10-25,2026-10-28,3 a 4 dias,3,4,3.5,Em andamento,3.5,Documentar e entregar o projeto
+Tratar erros da API e mensagens ao usuário,1502,Sub-task,"Qualidade, publicação e documentação",S06 - Validação e entrega,Frontend,2026-10-26,2026-10-27,1 a 2 dias,1,2,1.5,Em andamento,0,Documentar e entregar o projeto
+Preparar publicação dos serviços,1503,Story,"Qualidade, publicação e documentação",S06 - Validação e entrega,DevOps,2026-10-25,2026-10-27,3 dias,3,3,3,Concluído,3,Documentar e entregar o projeto
+Verificar configuração e saúde após publicação,1504,Sub-task,"Qualidade, publicação e documentação",S06 - Validação e entrega,DevOps,2026-10-26,2026-10-26,1 dia,1,1,1,Em andamento,0,Documentar e entregar o projeto
+Concluir documentação e apresentação do produto,1505,Story,"Qualidade, publicação e documentação",S06 - Validação e entrega,Documentação,2026-10-25,2026-10-27,2 a 3 dias,2,3,2.5,Em andamento,2.5,Documentar e entregar o projeto
+Revisar conteúdo e materiais de entrega,1506,Sub-task,"Qualidade, publicação e documentação",S06 - Validação e entrega,Documentação,2026-10-26,2026-10-27,1 a 2 dias,1,2,1.5,Em andamento,0,Documentar e entregar o projeto

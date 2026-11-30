@@ -1,0 +1,16 @@
+Módulo,Rota,Seção do menu,Descrição,Acesso
+Dashboard,/,Navegação,"Mapa do Google com um marcador por escola, faixa de indicadores (escolas, alunos, nota média, % rural) e lista lateral com busca por nome ou endereço.",Todos
+ODS 4,/ods4,Navegação,"Página sobre o ODS 4 com abas Visão geral, Cenário global, Brasil, Metas e Desafios e caminhos, com gráficos e fontes citadas.",Todos
+Escolas,/escolas,Cadastros,"Cadastro de escolas, com tipo de escola.","Criar, editar e excluir: administrador"
+Cursos,/cursos,Cadastros,"Cadastro de cursos, com carga horária e escola.","Criar, editar e excluir: administrador"
+Alunos,/alunos,Cadastros,"Perfil dos alunos sem nome, só com indicadores: área, distância até a escola, tipo de transporte e tempo de deslocamento.","Criar, editar e excluir: administrador"
+Professores,/professores,Cadastros,"Cadastro de professores, com especialidade e escola. Os professores também são os administradores do sistema.","Criar, editar e excluir: administrador"
+Endereços,/enderecos,Cadastros,Endereços das escolas; a API consulta o CEP e usa a Geocoding API para gravar latitude e longitude.,"Criar, editar e excluir: administrador"
+Avaliações de Cursos,/av-cursos,Avaliações,"Notas dos cursos de 0 a 10 (boa a partir de 7, atenção a partir de 5).","Criar, editar e excluir: administrador"
+Avaliações de Qualidade,/av-qualidade,Avaliações,"Notas de qualidade das escolas de 1 a 5, com estrelas (boa a partir de 4, atenção a partir de 2,5).","Criar, editar e excluir: administrador"
+Produtos,/produtos,Suprimentos,Catálogo de materiais escolares.,"Criar, editar e excluir: administrador"
+Pedidos,/pedidos,Suprimentos,Pedidos de materiais escolares (mini comércio eletrônico para estudo).,"Criar, editar e excluir: administrador"
+Relatório Gerencial,/progressos,Acompanhamento,"Abas Avaliação por Região, Avaliação dos Cursos e Escolas, com gráfico comparativo, faixas de nota e aviso de amostra pequena.",Todos
+Central de Eventos,/eventos,Acompanhamento,"Registra as chamadas à API e os erros do console, com exportação em JSON.",Todos
+Documentação,/docs,Projeto,Documentação técnica do sistema.,Todos
+Agradecimentos,/agradecimentos,Projeto,"Resumo do sistema, arquitetura, tecnologias e a jornada do curso, com carta de agradecimento.",Todos

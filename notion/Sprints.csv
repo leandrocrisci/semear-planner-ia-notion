@@ -1,0 +1,7 @@
+Sprint,Meta (épico),Início,Fim,Itens,Stories,Planejado (dias),Concluído (dias),Em aberto (dias),% concluído,Status
+S01 - Descoberta e fundação,Produto e arquitetura,2026-10-01,2026-10-04,4,2,8,8,0,100.0,Concluída
+S02 - API e dados,API e persistência de dados,2026-10-06,2026-10-10,5,3,12,12,0,100.0,Concluída
+S03 - Interface e cadastros,Interface e gestão educacional,2026-10-12,2026-10-16,6,3,12.5,12.5,0,100.0,Concluída
+S04 - Avaliações e indicadores,Avaliações e acompanhamento do ODS 4,2026-10-17,2026-10-21,6,3,10.5,10.5,0,100.0,Concluída
+S05 - Suprimentos e segurança,Suprimentos e controle de acesso,2026-10-22,2026-10-25,6,3,11,7.5,3.5,68.2,Em andamento
+S06 - Validação e entrega,"Qualidade, publicação e documentação",2026-10-25,2026-10-28,6,3,9,3,6,33.3,Em andamento
