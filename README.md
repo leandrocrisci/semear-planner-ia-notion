@@ -94,7 +94,7 @@ As cinco primeiras seguem o método da Trilha. A sexta é uma evolução própri
 | 5 | [Revisar o progresso](habilidades/05-revisar-o-progresso.md) | Mede o avanço e prepara a semana | Calcula % concluído e velocidade, destaca 3 avanços, 3 riscos e 1 decisão e registra em **Acompanhamento** |
 | 6 | [Registrar decisões e aprendizados](habilidades/06-registrar-decisoes-e-aprendizados.md) *(extra)* | Guarda o "porquê" das decisões | Escreve registros curtos e encontráveis na **Base de Conhecimento** |
 
-> **Status dos testes:** as habilidades estão escritas e prontas para testar. Registre o resultado de cada teste na tabela do fim de [docs/demonstracao.md](docs/demonstracao.md) e troque o status "A testar" por "Testada" no Planner.
+> **Status dos testes reais (30/11/2026):** as habilidades 1–3 foram executadas com gravações confirmadas no Notion; as habilidades 4–6 ainda estão pendentes. A tabela em [docs/demonstracao.md](docs/demonstracao.md) acompanha o progresso. As capturas em `evidencias/` comprovam os testes de conexão com as bases, não as seis habilidades.
 
 ## 6. Demonstração prática
 
