@@ -151,9 +151,11 @@ Preencha depois de testar.
 
 | Habilidade | Data do teste | Funcionou como esperado? | O que ajustei na instrução |
 | --- | --- | --- | --- |
-| 1. Esclarecer e registrar o objetivo | | | |
-| 2. Transformar o objetivo em plano de ação | | | |
-| 3. Adaptar o plano à rotina | | | |
-| 4. Antecipar obstáculos e definir alternativas | | | |
-| 5. Revisar o progresso | | | |
-| 6. Registrar decisões e aprendizados | | | |
+| 1. Esclarecer e registrar o objetivo | 30/11/2026 | Sim; registro confirmado no Notion | Clarificou o objetivo e o critério antes de gravar |
+| 2. Transformar o objetivo em plano de ação | 30/11/2026 | Sim, após corrigir a opção de seleção | Documentada a regra para evitar vírgulas em nomes de opções |
+| 3. Adaptar o plano à rotina | 30/11/2026 | Sim; rotina confirmada e salva no Notion | Ajustou o cronograma após identificar divergência entre estimativa da história e subtarefas |
+| 4. Antecipar obstáculos e definir alternativas | Pendente | | |
+| 5. Revisar o progresso | Pendente | | |
+| 6. Registrar decisões e aprendizados | Pendente | | |
+
+As imagens em `evidencias/` registram os testes de conexão e leitura/escrita no Notion. Ainda faltam capturas das respostas das seis habilidades.
