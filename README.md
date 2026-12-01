@@ -94,7 +94,7 @@ As cinco primeiras seguem o método da Trilha. A sexta é uma evolução própri
 | 5 | [Revisar o progresso](habilidades/05-revisar-o-progresso.md) | Mede o avanço e prepara a semana | Calcula % concluído e velocidade, destaca 3 avanços, 3 riscos e 1 decisão e registra em **Acompanhamento** |
 | 6 | [Registrar decisões e aprendizados](habilidades/06-registrar-decisoes-e-aprendizados.md) *(extra)* | Guarda o "porquê" das decisões | Escreve registros curtos e encontráveis na **Base de Conhecimento** |
 
-> **Status dos testes reais (30/11/2026):** as habilidades 1–3 foram executadas com gravações confirmadas no Notion; as habilidades 4–6 ainda estão pendentes. A tabela em [docs/demonstracao.md](docs/demonstracao.md) acompanha o progresso. As capturas em `evidencias/` comprovam os testes de conexão com as bases, não as seis habilidades.
+> **Status dos testes reais (30/11/2026):** as seis habilidades foram executadas com registros confirmados no Notion. A tabela em [docs/demonstracao.md](docs/demonstracao.md) lista os resultados e links. As capturas em `evidencias/` comprovam os testes de integração com as bases; capturas de respostas das habilidades ainda estão pendentes.
 
 ## 6. Demonstração prática
 
@@ -109,7 +109,7 @@ Resumo do estado do plano que a habilidade de revisão lê (26/10/2026):
 | Velocidade média | 8,9 dias por sprint |
 | Risco em aberto mais importante | Módulo n8n em produção |
 
-> As respostas em `docs/demonstracao.md` são exemplos do formato esperado. **Substitua pelas respostas e prints reais dos seus testes** antes de entregar.
+> As respostas de exemplo em `docs/demonstracao.md` continuam ilustrativas para o objetivo Semear original; a tabela final registra os seis testes reais do objetivo de controle de edição e aponta para os registros no Notion. Ainda falta publicar ao menos uma captura visual de resposta de habilidade.
 
 ## 7. Como usar
 
