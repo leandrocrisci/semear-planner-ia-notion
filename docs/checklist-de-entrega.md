@@ -15,7 +15,7 @@ Atualizado em 30/11/2026 após validação e publicação do repositório.
 ## Evidências
 
 - [x] Capturas do Planner de exemplo em `evidencias/` (ver [README das evidências](../evidencias/README.md)).
-- [ ] Print de pelo menos uma habilidade respondendo. As capturas atuais documentam os testes de conexão com as bases.
+- [x] Capturas dos resultados salvos pelas habilidades 4–6 adicionadas a `evidencias/`; elas mostram os registros produzidos no Notion.
 - [x] As capturas publicadas não mostram o nome do espaço de trabalho que aparecia em três delas; essa região foi ocultada.
 - [x] Toda imagem citada nos documentos existe e abre.
 

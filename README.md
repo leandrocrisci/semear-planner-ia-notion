@@ -94,7 +94,7 @@ As cinco primeiras seguem o método da Trilha. A sexta é uma evolução própri
 | 5 | [Revisar o progresso](habilidades/05-revisar-o-progresso.md) | Mede o avanço e prepara a semana | Calcula % concluído e velocidade, destaca 3 avanços, 3 riscos e 1 decisão e registra em **Acompanhamento** |
 | 6 | [Registrar decisões e aprendizados](habilidades/06-registrar-decisoes-e-aprendizados.md) *(extra)* | Guarda o "porquê" das decisões | Escreve registros curtos e encontráveis na **Base de Conhecimento** |
 
-> **Status dos testes reais (30/11/2026):** as seis habilidades foram executadas com registros confirmados no Notion. A tabela em [docs/demonstracao.md](docs/demonstracao.md) lista os resultados e links. As capturas em `evidencias/` comprovam os testes de integração com as bases; capturas de respostas das habilidades ainda estão pendentes.
+> **Status dos testes reais (30/11/2026):** as seis habilidades foram executadas com registros confirmados no Notion. A tabela em [docs/demonstracao.md](docs/demonstracao.md) lista os resultados e links. `evidencias/` contém as capturas dos resultados salvos pelas habilidades 4–6 e dos testes de integração.
 
 ## 6. Demonstração prática
 
@@ -109,7 +109,7 @@ Resumo do estado do plano que a habilidade de revisão lê (26/10/2026):
 | Velocidade média | 8,9 dias por sprint |
 | Risco em aberto mais importante | Módulo n8n em produção |
 
-> As respostas de exemplo em `docs/demonstracao.md` continuam ilustrativas para o objetivo Semear original; a tabela final registra os seis testes reais do objetivo de controle de edição e aponta para os registros no Notion. Ainda falta publicar ao menos uma captura visual de resposta de habilidade.
+> As respostas de exemplo em `docs/demonstracao.md` continuam ilustrativas para o objetivo Semear original; a tabela final registra os seis testes reais do objetivo de controle de edição e aponta para os registros no Notion. As capturas das saídas reais das habilidades 4–6 estão em `evidencias/`.
 
 ## 7. Como usar
 
@@ -134,7 +134,8 @@ semear-planner-ia-notion/
 │   └── checklist-de-entrega.md
 ├── habilidades/               As seis habilidades (instruções para a IA)
 ├── notion/                    Bases do Planner em CSV
-├── imagens/                   Diagrama e prints de evidência
+├── imagens/                   Diagrama do Planner
+├── evidencias/                Capturas dos testes de integração e das habilidades
 ├── scripts/criar_issues.py    Cria milestones, labels e issues com a CLI do GitHub
 └── .github/ISSUE_TEMPLATE/    Modelo de issue
 ```
@@ -143,7 +144,7 @@ semear-planner-ia-notion/
 
 Veja a lista completa em [docs/checklist-de-entrega.md](docs/checklist-de-entrega.md). Os pontos que mais pesam:
 
-- [ ] Cada habilidade descrita foi testada, e a demonstração mostra a resposta real.
+- [x] As seis habilidades foram testadas; a demonstração lista os resultados reais e links para os registros no Notion.
 - [ ] Nenhum print traz dado pessoal ou confidencial.
 - [ ] Toda imagem citada existe e abre.
 - [ ] O link enviado é o do repositório, e não o de um arquivo dentro dele.

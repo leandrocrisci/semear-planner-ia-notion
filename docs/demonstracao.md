@@ -2,7 +2,7 @@
 
 Esta página mostra como cada habilidade é acionada com o objetivo **"Entregar o sistema Semear"**. Os números vêm do Planner importado.
 
-> **Sobre esta demonstração:** as seções 1–6 acima são exemplos ilustrativos para o objetivo “Entregar o sistema Semear”. Os seis testes reais foram executados em 30/11/2026 para o objetivo “Implementar segurança para controlar a edição no Semear”; os respectivos registros do Planner estão ligados na tabela ao final. As capturas em `evidencias/` comprovam os testes de integração com Notion; ainda faltam capturas das respostas das habilidades.
+> **Sobre esta demonstração:** as seções 1–6 acima são exemplos ilustrativos para o objetivo “Entregar o sistema Semear”. Os seis testes reais foram executados em 30/11/2026 para o objetivo “Implementar segurança para controlar a edição no Semear”; os respectivos registros do Planner estão ligados na tabela ao final. `evidencias/` contém capturas dos resultados salvos pelas habilidades 4–6 e dos testes de integração.
 
 ---
 
@@ -154,8 +154,8 @@ Preencha depois de testar.
 | 1. Esclarecer e registrar o objetivo | 30/11/2026 | Sim; objetivo e critério confirmados no Notion ([registro](https://app.notion.com/p/42840a50be25816b9815dd8364398c13)) | Pediu os dados essenciais antes de gravar |
 | 2. Transformar o objetivo em plano de ação | 30/11/2026 | Sim; plano salvo no Notion ([Plano de Ação](https://app.notion.com/p/42840a50be2581dbae63f59479c00496), [Sprints](https://app.notion.com/p/42840a50be2581e5aa1dec40ed8b2976)) | Corrigida a regra de nomenclatura: opções Select não devem conter vírgulas |
 | 3. Adaptar o plano à rotina | 30/11/2026 | Sim; rotina confirmada e salva ([Rotina](https://app.notion.com/p/42840a50be25814a9791f767e6e2919e)) | Ajustou o cronograma após identificar divergência entre estimativa da história e subtarefas |
-| 4. Antecipar obstáculos e definir alternativas | 30/11/2026 | Sim; cinco obstáculos salvos como “Em aberto” ([base](https://app.notion.com/p/42840a50be2581128438d35ccaebcfad)) | Marcou hipóteses de segurança como riscos a validar, não falhas confirmadas |
-| 5. Revisar o progresso | 30/11/2026 | Sim; revisão geral salva em Acompanhamento ([registro](https://app.notion.com/p/42940a50be25814180abecd49cde51b4)) | Separou esforço por histórias de contagens de itens e preservou status sem evidência de conclusão |
-| 6. Registrar decisões e aprendizados | 30/11/2026 | Sim; nota salva na Base de Conhecimento ([registro](https://app.notion.com/p/42940a50be258168afd9f7ca71c69753)) | Mapeou “Armadilha conhecida” para o tipo “Nota” disponível na base |
+| 4. Antecipar obstáculos e definir alternativas | 30/11/2026 | Sim; cinco obstáculos salvos como “Em aberto” ([base](https://app.notion.com/p/42840a50be2581128438d35ccaebcfad), [captura](../evidencias/habilidade-04-permissoes.png)) | Marcou hipóteses de segurança como riscos a validar, não falhas confirmadas |
+| 5. Revisar o progresso | 30/11/2026 | Sim; revisão geral salva em Acompanhamento ([registro](https://app.notion.com/p/42940a50be25814180abecd49cde51b4), [captura](../evidencias/habilidade-05-revisao-progresso.png)) | Separou esforço por histórias de contagens de itens e preservou status sem evidência de conclusão |
+| 6. Registrar decisões e aprendizados | 30/11/2026 | Sim; nota salva na Base de Conhecimento ([registro](https://app.notion.com/p/42940a50be258168afd9f7ca71c69753), [captura](../evidencias/habilidade-06-nota-aprendizado.png)) | Mapeou “Armadilha conhecida” para o tipo “Nota” disponível na base |
 
-As imagens em `evidencias/` registram os testes de conexão e leitura/escrita no Notion. Os registros vinculados acima comprovam as gravações dos seis testes reais; a captura visual de pelo menos uma resposta de habilidade continua pendente.
+As imagens em `evidencias/` registram os testes de conexão e leitura/escrita no Notion. Os registros vinculados acima comprovam as gravações dos seis testes reais; as capturas das habilidades 4–6 mostram os resultados salvos no Notion, não a conversa do assistente.
