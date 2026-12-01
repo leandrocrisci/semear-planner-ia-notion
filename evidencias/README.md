@@ -8,7 +8,7 @@ Capturas feitas em 30/11/2026 para verificar a leitura e a escrita do Notion pel
 - `sprints.png`: percentuais concluídos por sprint.
 - `teste-conexao.png`: linha de conexão criada na base Acompanhamento.
 
-As imagens que exibiam o nome do espaço de trabalho foram ocultadas nessa região antes da publicação. Estes registros comprovam os testes da integração; não substituem os prints das seis habilidades descritos em `docs/demonstracao.md`.
+O nome do espaço de trabalho que aparecia em três capturas foi ocultado antes da publicação. As cinco primeiras imagens documentam testes de integração e leitura/escrita no Notion. As capturas abaixo mostram os registros salvos pelas habilidades 4–6; a imagem de n8n é apenas contexto de um obstáculo que já existia.
 
 ## Resultados reais das habilidades e contexto
 
