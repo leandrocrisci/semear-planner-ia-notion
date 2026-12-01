@@ -10,7 +10,7 @@ Atualizado em 30/11/2026 após validação e publicação do repositório.
 - [x] A estrutura do Planner está documentada (bases, propriedades e relações).
 - [x] Cada habilidade tem nome, descrição e o que ela faz.
 - [x] Existe uma demonstração prática com o objetivo escolhido.
-- [ ] **Cada habilidade descrita foi testada**, e a demonstração mostra a resposta **real**. Habilidades 1–3 testadas; 4–6 pendentes.
+- [x] **As seis habilidades foram testadas**; a demonstração registra os resultados reais e links para os registros no Notion.
 
 ## Evidências
 
